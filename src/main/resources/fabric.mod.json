@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "cobblesync",
+  "version": "${version}",
+
+  "name": "CobbleSync",
+  "description": "",
+  "authors": [],
+  "contact": {},
+
+  "license": "All-Rights-Reserved",
+  "icon": "assets/cobblesync/icon.png",
+
+  "environment": "server",
+  "entrypoints": {
+    "main": ["com.rengv.cobblesync.CobbleSync"]
+  },
+
+
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
